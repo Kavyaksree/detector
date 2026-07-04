@@ -38,6 +38,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Special thanks to the contributors and the open-source community.
 
 ### Contact
-For any inquiries, please reach out to [Your Email] or open an issue in the repository.
+For any inquiries, please reach out or open an issue in the repository.
 
 ### Date of Documentation: 2026-04-06
